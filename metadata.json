@@ -1,0 +1,6 @@
+{
+  "name": "UED AI",
+  "description": "Trợ lý truy vấn và phân tích Chương trình giáo dục phổ thông 2018 môn Tin học và Công nghệ cấp tiểu học — Sản phẩm nghiên cứu học phần của sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
